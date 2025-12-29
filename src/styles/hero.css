@@ -1,0 +1,109 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  min-height: 36vh;
+  padding: 16px 32px;
+  background:
+    radial-gradient(700px circle at 15% 20%, #dbeafe 0%, transparent 45%),
+    radial-gradient(650px circle at 85% 75%, #ede9fe 0%, transparent 45%),
+    linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+}
+
+.hero-lottie {
+  width: 220px;
+}
+
+.hero-lottie svg {
+  width: 100%;
+  max-height: 200px;
+}
+
+.hero-center {
+  max-width: 500px;
+  text-align: center;
+}
+
+.hero-center h1 {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #111827;
+  margin-bottom: 6px;
+  white-space: nowrap;
+}
+
+.hero-center p {
+  font-size: 14.5px;
+  color: #374151;
+  margin-bottom: 14px;
+  white-space: nowrap;
+}
+
+.hero-center button {
+  padding: 9px 22px;
+  background: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 5px 12px rgba(79, 70, 229, 0.22);
+}
+
+.hero-center button:hover {
+  background: #4338ca;
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 32vh;
+    padding: 14px 24px;
+  }
+
+  .hero-center h1,
+  .hero-center p {
+    white-space: normal;
+  }
+
+  .hero-lottie {
+    width: 200px;
+  }
+
+  .hero-lottie svg {
+    max-height: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    min-height: auto;
+    padding: 22px 16px;
+    text-align: center;
+  }
+
+  .hero-lottie {
+    width: 180px;
+  }
+
+  .hero-lottie svg {
+    max-height: 160px;
+  }
+
+  .hero-center h1 {
+    font-size: 24px;
+    white-space: normal;
+  }
+
+  .hero-center p {
+    font-size: 14px;
+    white-space: normal;
+  }
+
+  .hero-lottie:last-child {
+    display: none;
+  }
+}

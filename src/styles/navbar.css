@@ -1,0 +1,107 @@
+/* ================= HEADER ================= */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 50px;
+  background: linear-gradient(90deg, #f8fafc, #eef2ff);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* ================= LOGO ================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.logo img {
+  width: 34px;
+  height: 34px;
+}
+
+/* ================= MENU ================= */
+
+.menu {
+  display: flex;
+  gap: 28px;
+}
+
+.menu-link {
+  position: relative;
+  text-decoration: none;
+  font-size: 15px;
+  color: #475569;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+.menu-link:hover {
+  color: #4f46e5;
+}
+
+.menu-link.active {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.menu-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: #4f46e5;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
+
+  .menu {
+    gap: 20px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 12px 16px;
+  }
+
+  .logo {
+    margin-bottom: 10px;
+  }
+
+  .menu {
+    width: 100%;
+    justify-content: space-around;
+    gap: 0;
+  }
+
+  .menu-link {
+    font-size: 14px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 480px) {
+  .menu-link {
+    font-size: 13px;
+  }
+}
